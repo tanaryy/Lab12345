@@ -30,7 +30,7 @@ jobs:
 
       - name: Publish app (${{ matrix.configuration }})
         run: >
-          dotnet publish src/LabCI.App/LabCI.App.csproj
+          dotnet publish src/Lab12345.App/Lab12345.App.csproj
           --no-restore
           --configuration ${{ matrix.configuration }}
           --output ./artifacts/${{ matrix.configuration }}
